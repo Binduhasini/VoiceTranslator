@@ -1,4 +1,4 @@
-# Document Reader for Illiterate Users
+# Document Translator for Illiterate Users
 
 A Python application that helps users understand documents by extracting text from images, translating them into their preferred language, and reading them aloud.
 

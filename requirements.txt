@@ -1,0 +1,8 @@
+
+customtkinter
+pytesseract
+Pillow
+googletrans==4.0.0-rc1
+gtts
+pdf2image
+PyPDF2
